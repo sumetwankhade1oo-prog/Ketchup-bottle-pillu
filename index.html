@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pampered Period Journey for Pillu 💕</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffebee;
+            color: #d81b60;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        header {
+            background-color: #ff4081;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+        }
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: none;
+        }
+        .active {
+            display: block;
+        }
+        .love-note {
+            font-style: italic;
+            color: #e91e63;
+            font-size: 20px;
+            margin: 20px;
+        }
+        .tips {
+            text-align: left;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        .puppy {
+            width: 100px;
+            height: 100px;
+            background: url('https://www.transparentpng.com/thumb/dog-puppy/cute-puppy-transparent-background-1.png') no-repeat;
+            background-size: contain;
+            position: absolute;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .puppy-1 { top: 10%; left: 10%; }
+        .puppy-2 { top: 20%; right: 10%; }
+        .puppy-3 { bottom: 20%; left: 20%; }
+        .puppy-4 { bottom: 10%; right: 20%; }
+        .cake {
+            width: 120px;
+            height: 100px;
+            background: url('https://www.transparentpng.com/thumb/cake/cake-png-image-8.png') no-repeat;
+            background-size: contain;
+            position: absolute;
+            animation: float 3s infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+        }
+        .cake-1 { top: 15%; left: 15%; }
+        .cake-2 { top: 25%; right: 15%; }
+        .food {
+            width: 100px;
+            height: 100px;
+            background: url('https://www.transparentpng.com/thumb/food/food-png-18.png') no-repeat;
+            background-size: contain;
+            position: absolute;
+            animation: spin 4s infinite linear;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .food-1 { bottom: 15%; left: 10%; }
+        .food-2 { bottom: 10%; right: 10%; }
+        button {
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #e91e63;
+        }
+        .ketchup {
+            width: 100px;
+            height: auto;
+            margin: 20px auto;
+        }
+        .love-text {
+            font-size: 24px;
+            color: #6a1b9a;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        @media (max-width: 600px) {
+            section {
+                padding: 10px;
+            }
+            .puppy, .cake, .food {
+                width: 70px;
+                height: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Beautiful Pillu, You're a Star 💖</h1>
+        <p>A fun journey to comfort you during your period with love and surprises!</p>
+    </header>
+
+    <!-- Slide 1 -->
+    <section id="slide-1" class="active">
+        <div class="love-note">
+            "Dearest Pillu, welcome to your special pampering adventure! Let’s ease your period with love and fun. 😘"
+        </div>
+        <div class="puppy puppy-1"></div>
+        <div class="puppy puppy-2"></div>
+        <button onclick="nextSlide(2)">Start Your Journey</button>
+    </section>
+
+    <!-- Slide 2 -->
+    <section id="slide-2">
+        <h2>Meet the Puppies! 🐶</h2>
+        <p>These cute pups are here to make you smile. Watch them bounce!</p>
+        <div class="puppy puppy-1"></div>
+        <div class="puppy puppy-2"></div>
+        <div class="puppy puppy-3"></div>
+        <div class="puppy puppy-4"></div>
+        <button onclick="nextSlide(3)">Next: Comfort Tips</button>
+    </section>
+
+    <!-- Slide 3 -->
+    <section id="slide-3">
+        <h2>Comfort Tips for You, Pillu 🌸</h2>
+        <div class="tips">
+            <ul>
+                <li><strong>Heat Therapy:</strong> Use a hot water bottle on your tummy to ease cramps.</li>
+                <li><strong>Cozy Rest:</strong> Snuggle in a blanket and watch your favorite show.</li>
+                <li><strong>Hydrate:</strong> Sip warm herbal tea like chamomile.</li>
+                <li><strong>Treat Yourself:</strong> Enjoy some chocolate or a sweet snack.</li>
+                <li><strong>Gentle Stretch:</strong> Try light yoga to relax your body.</li>
+            </ul>
+        </div>
+        <button onclick="nextSlide(4)">Next: More Puppies</button>
+    </section>
+
+    <!-- Slide 4 -->
+    <section id="slide-4">
+        <h2>More Adorable Puppies! 🐾</h2>
+        <p>Let these little friends cheer you up with their bounces!</p>
+        <div class="puppy puppy-1"></div>
+        <div class="puppy puppy-2"></div>
+        <div class="puppy puppy-3"></div>
+        <div class="puppy puppy-4"></div>
+        <button onclick="nextSlide(5)">Next: Yummy Cakes</button>
+    </section>
+
+    <!-- Slide 5 -->
+    <section id="slide-5">
+        <h2>Delicious Cakes for You! 🍰</h2>
+        <p>Imagine these floating cakes – treat yourself to something sweet!</p>
+        <div class="cake cake-1"></div>
+        <div class="cake cake-2"></div>
+        <button onclick="nextSlide(6)">Next: Tasty Food</button>
+    </section>
+
+    <!-- Slide 6 -->
+    <section id="slide-6">
+        <h2>Tasty Treats Await! 🍽️</h2>
+        <p>Watch these yummy foods spin – perfect for a period pick-me-up!</p>
+        <div class="food food-1"></div>
+        <div class="food food-2"></div>
+        <button onclick="nextSlide(7)">Next: Relax More</button>
+    </section>
+
+    <!-- Slide 7 -->
+    <section id="slide-7">
+        <h2>Relaxation Time 🌿</h2>
+        <p>Take a warm bath or nap to soothe your body. You deserve it!</p>
+        <div class="puppy puppy-1"></div>
+        <div class="puppy puppy-2"></div>
+        <button onclick="nextSlide(8)">Next: Sweet Affirmations</button>
+    </section>
+
+    <!-- Slide 8 -->
+    <section id="slide-8">
+        <h2>Sweet Affirmations for Pillu 💕</h2>
+        <p>You are strong, beautiful, and loved. Rest and recharge!</p>
+        <div class="cake cake-1"></div>
+        <div class="food food-1"></div>
+        <button onclick="nextSlide(9)">Next: Puppy Love</button>
+    </section>
+
+    <!-- Slide 9 -->
+    <section id="slide-9">
+        <h2>More Puppy Cuddles! 🐶</h2>
+        <p>Let these pups wrap you in virtual hugs to ease your day.</p>
+        <div class="puppy puppy-1"></div>
+        <div class="puppy puppy-2"></div>
+        <div class="puppy puppy-3"></div>
+        <div class="puppy puppy-4"></div>
+        <button onclick="nextSlide(10)">Next: Final Surprise</button>
+    </section>
+
+    <!-- Slide 10 -->
+    <section id="slide-10">
+        <h2>sumi loves pillu 🌟</h2>
+        <p>Thank you for joining this journey, Pillu! Here’s your final treat:</p>
+        <div class="love-text">my little ketchup bottle 🍅</div>
+        <img src="https://www.transparentpng.com/thumb/ketchup/ketchup-png-image-2.png" alt="Ketchup Bottle" class="ketchup">
+    </section>
+
+    <script>
+        function nextSlide(slideNumber) {
+            document.querySelectorAll('section').forEach(section => section.classList.remove('active'));
+            document.getElementById('slide-' + slideNumber).classList.add('active');
+        }
+    </script>
+</body>
+</html>
